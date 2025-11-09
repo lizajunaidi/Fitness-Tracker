@@ -1,0 +1,14 @@
+{"completedSessions": [
+    {
+        "intensity": "Easy",
+        "distance": 20,
+        "time": 10,
+        "category": "Biking"
+    },
+    {
+        "intensity": "Moderate",
+        "distance": 15,
+        "time": 20,
+        "category": "Running"
+    }
+]}
